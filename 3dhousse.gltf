@@ -1,0 +1,720 @@
+{
+    "asset": {
+        "copyright": "2024 (c) Adobe Inc.",
+        "generator": "Adobe Substance 3D Stager - 08422fbca8eef956971d979736c3f97c5124c02e",
+        "version": "2.0"
+    },
+    "accessors": [
+        {
+            "bufferView": 0,
+            "componentType": 5126,
+            "count": 1806,
+            "type": "VEC3",
+            "max": [
+                1.0,
+                45.97180938720703,
+                1.0
+            ],
+            "min": [
+                -1.0,
+                -1.0,
+                -1.0
+            ]
+        },
+        {
+            "bufferView": 1,
+            "componentType": 5126,
+            "count": 1806,
+            "type": "VEC3"
+        },
+        {
+            "bufferView": 2,
+            "componentType": 5126,
+            "count": 1806,
+            "type": "VEC2"
+        },
+        {
+            "bufferView": 3,
+            "componentType": 5125,
+            "count": 330,
+            "type": "SCALAR",
+            "max": [
+                1695.0
+            ],
+            "min": [
+                464.0
+            ]
+        },
+        {
+            "bufferView": 4,
+            "componentType": 5125,
+            "count": 1920,
+            "type": "SCALAR",
+            "max": [
+                1805.0
+            ],
+            "min": [
+                672.0
+            ]
+        },
+        {
+            "bufferView": 5,
+            "componentType": 5125,
+            "count": 180,
+            "type": "SCALAR",
+            "max": [
+                1665.0
+            ],
+            "min": [
+                1546.0
+            ]
+        },
+        {
+            "bufferView": 6,
+            "componentType": 5125,
+            "count": 1026,
+            "type": "SCALAR",
+            "max": [
+                1693.0
+            ],
+            "min": [
+                24.0
+            ]
+        },
+        {
+            "bufferView": 7,
+            "componentType": 5125,
+            "count": 36,
+            "type": "SCALAR",
+            "max": [
+                23.0
+            ],
+            "min": [
+                0.0
+            ]
+        },
+        {
+            "bufferView": 8,
+            "componentType": 5126,
+            "count": 83,
+            "type": "VEC3",
+            "max": [
+                0.5,
+                2.0999999046325685,
+                0.026666663587093355
+            ],
+            "min": [
+                -0.5,
+                0.0,
+                -0.05333332717418671
+            ]
+        },
+        {
+            "bufferView": 9,
+            "componentType": 5126,
+            "count": 83,
+            "type": "VEC3"
+        },
+        {
+            "bufferView": 10,
+            "componentType": 5126,
+            "count": 83,
+            "type": "VEC2"
+        },
+        {
+            "bufferView": 11,
+            "componentType": 5125,
+            "count": 141,
+            "type": "SCALAR",
+            "max": [
+                82.0
+            ],
+            "min": [
+                0.0
+            ]
+        },
+        {
+            "bufferView": 12,
+            "componentType": 5126,
+            "count": 237,
+            "type": "VEC3",
+            "max": [
+                0.13793155550956727,
+                0.04349301755428314,
+                0.07251644879579544
+            ],
+            "min": [
+                -0.04349547252058983,
+                -0.04352371022105217,
+                0.002511584199965
+            ]
+        },
+        {
+            "bufferView": 13,
+            "componentType": 5126,
+            "count": 237,
+            "type": "VEC3"
+        },
+        {
+            "bufferView": 14,
+            "componentType": 5126,
+            "count": 237,
+            "type": "VEC2"
+        },
+        {
+            "bufferView": 15,
+            "componentType": 5125,
+            "count": 792,
+            "type": "SCALAR",
+            "max": [
+                236.0
+            ],
+            "min": [
+                0.0
+            ]
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteOffset": 0,
+            "byteLength": 21672,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 21672,
+            "byteLength": 21672,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 43344,
+            "byteLength": 14448,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 57792,
+            "byteLength": 1320,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 59112,
+            "byteLength": 7680,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 66792,
+            "byteLength": 720,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 67512,
+            "byteLength": 4104,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 71616,
+            "byteLength": 144,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 71760,
+            "byteLength": 996,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 72756,
+            "byteLength": 996,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 73752,
+            "byteLength": 664,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 74416,
+            "byteLength": 564,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 74980,
+            "byteLength": 2844,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 77824,
+            "byteLength": 2844,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 80668,
+            "byteLength": 1896,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 82564,
+            "byteLength": 3168,
+            "target": 34963
+        }
+    ],
+    "buffers": [
+        {
+            "byteLength": 85732,
+            "uri": "3dhousse_binary.bin"
+        }
+    ],
+    "images": [
+        {
+            "name": "autumn_leaves_960x960_L542_full_repeat",
+            "uri": "3dhousse_images/autumn_leaves_960x960_L542_full_repeat.jpg",
+            "mimeType": "image/jpeg"
+        },
+        {
+            "name": "base_color_image_texture",
+            "uri": "3dhousse_images/base_color_image_texture.jpg",
+            "mimeType": "image/jpeg"
+        },
+        {
+            "name": "sampler_sampler",
+            "uri": "3dhousse_images/sampler_sampler.png",
+            "mimeType": "image/png"
+        },
+        {
+            "name": "normal_image_texture",
+            "uri": "3dhousse_images/normal_image_texture.png",
+            "mimeType": "image/png"
+        },
+        {
+            "name": "base_color_image_texture_0",
+            "uri": "3dhousse_images/base_color_image_texture_0.jpg",
+            "mimeType": "image/jpeg"
+        },
+        {
+            "name": "roughness_image_texture",
+            "uri": "3dhousse_images/roughness_image_texture.png",
+            "mimeType": "image/png"
+        },
+        {
+            "name": "normal_image_texture_0",
+            "uri": "3dhousse_images/normal_image_texture_0.png",
+            "mimeType": "image/png"
+        },
+        {
+            "name": "base_color_image_texture_1",
+            "uri": "3dhousse_images/base_color_image_texture_1.jpg",
+            "mimeType": "image/jpeg"
+        },
+        {
+            "name": "sampler_sampler_0",
+            "uri": "3dhousse_images/sampler_sampler_0.png",
+            "mimeType": "image/png"
+        },
+        {
+            "name": "normal_image_texture_1",
+            "uri": "3dhousse_images/normal_image_texture_1.png",
+            "mimeType": "image/png"
+        }
+    ],
+    "materials": [
+        {
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1.0
+                ],
+                "roughnessFactor": 0.10000000149011612
+            },
+            "name": "Polished Chrome",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.009446289390325547,
+                    0.009632780216634274,
+                    0.00949016772210598,
+                    1.0
+                ],
+                "metallicFactor": 0.0,
+                "roughnessFactor": 0.5
+            },
+            "name": "Black Melamine",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {
+                "baseColorTexture": {
+                    "index": 0,
+                    "extensions": {
+                        "KHR_texture_transform": {
+                            "offset": [
+                                -1,
+                                1
+                            ],
+                            "rotation": 1.5707963705062867,
+                            "scale": [
+                                1,
+                                1
+                            ]
+                        }
+                    }
+                },
+                "metallicFactor": 0.0,
+                "roughnessFactor": 0.30000001192092898
+            },
+            "name": "Autumn Leaves",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {
+                "baseColorTexture": {
+                    "index": 1
+                },
+                "metallicRoughnessTexture": {
+                    "index": 2
+                }
+            },
+            "normalTexture": {
+                "index": 3
+            },
+            "name": "marble_veined_material",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {
+                "baseColorTexture": {
+                    "index": 4
+                },
+                "metallicFactor": 0.0,
+                "metallicRoughnessTexture": {
+                    "index": 5
+                }
+            },
+            "normalTexture": {
+                "index": 6
+            },
+            "name": "Dark Ribbed Wood Type_material",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.5495979189872742,
+                    0.556086003780365,
+                    0.5531270503997803,
+                    1.0
+                ],
+                "roughnessFactor": 0.12999999523162843
+            },
+            "name": "metal_material",
+            "doubleSided": true,
+            "extensions": {
+                "KHR_materials_specular": {
+                    "specularColorFactor": [
+                        0.7372200489044188,
+                        0.7510700225830078,
+                        0.8170290589332581
+                    ]
+                }
+            }
+        },
+        {
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.021548684686422349,
+                    0.021548684686422349,
+                    0.021548684686422349,
+                    1.0
+                ]
+            },
+            "name": "Midnight Granite",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {},
+            "name": "Gjassss",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.5,
+                    0.5,
+                    0.5,
+                    1.0
+                ],
+                "metallicFactor": 0.0,
+                "roughnessFactor": 0.30000001192092898
+            },
+            "name": "default_gltf_material",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {
+                "baseColorTexture": {
+                    "index": 7
+                },
+                "metallicRoughnessTexture": {
+                    "index": 8
+                }
+            },
+            "normalTexture": {
+                "index": 3
+            },
+            "name": "Black Marble_material",
+            "doubleSided": true
+        },
+        {
+            "pbrMetallicRoughness": {
+                "metallicFactor": 0.0,
+                "roughnessFactor": 0.20000000298023225
+            },
+            "normalTexture": {
+                "index": 9
+            },
+            "name": "Granite Rough_material",
+            "doubleSided": true,
+            "extensions": {
+                "KHR_materials_transmission": {
+                    "transmissionFactor": 1
+                },
+                "KHR_materials_volume": {
+                    "thicknessFactor": 0
+                }
+            }
+        }
+    ],
+    "meshes": [
+        {
+            "name": "Cube-252E007_n3d",
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 0,
+                        "NORMAL": 1,
+                        "TEXCOORD_0": 2
+                    },
+                    "indices": 3,
+                    "material": 0
+                },
+                {
+                    "attributes": {
+                        "NORMAL": 1,
+                        "POSITION": 0,
+                        "TEXCOORD_0": 2
+                    },
+                    "indices": 4,
+                    "material": 1
+                },
+                {
+                    "attributes": {
+                        "POSITION": 0,
+                        "NORMAL": 1,
+                        "TEXCOORD_0": 2
+                    },
+                    "indices": 5,
+                    "material": 2
+                },
+                {
+                    "attributes": {
+                        "NORMAL": 1,
+                        "POSITION": 0,
+                        "TEXCOORD_0": 2
+                    },
+                    "indices": 6,
+                    "material": 3
+                },
+                {
+                    "attributes": {
+                        "POSITION": 0,
+                        "NORMAL": 1,
+                        "TEXCOORD_0": 2
+                    },
+                    "indices": 7,
+                    "material": 3
+                }
+            ]
+        },
+        {
+            "name": "DoorFrame_n3d",
+            "primitives": [
+                {
+                    "attributes": {
+                        "NORMAL": 9,
+                        "POSITION": 8,
+                        "TEXCOORD_0": 10
+                    },
+                    "indices": 11,
+                    "material": 4
+                }
+            ]
+        },
+        {
+            "name": "Handle_Back_n3d",
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 12,
+                        "NORMAL": 13,
+                        "TEXCOORD_0": 14
+                    },
+                    "indices": 15,
+                    "material": 5
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "working_cam_n3d"
+        },
+        {
+            "translation": [
+                -0.009585418738424778,
+                0.024131692945957185,
+                -0.2165239304304123
+            ],
+            "scale": [
+                1.039068341255188,
+                0.024131692945957185,
+                0.537189781665802
+            ],
+            "mesh": 0,
+            "name": "Cube%2E007_n3d"
+        },
+        {
+            "translation": [
+                0.285860538482666,
+                0.033196330070495608,
+                0.01865440607070923
+            ],
+            "scale": [
+                0.2661542594432831,
+                0.19430804252624513,
+                0.19430804252624513
+            ],
+            "mesh": 1,
+            "name": "DoorFrame_n3d"
+        },
+        {
+            "translation": [
+                0.20570892095565797,
+                0.2025037705898285,
+                -0.007590749301016331
+            ],
+            "scale": [
+                0.12048370391130448,
+                0.12048370391130448,
+                0.12048370391130448
+            ],
+            "mesh": 2,
+            "name": "Handle_Back_n3d"
+        },
+        {
+            "translation": [
+                -0.6374301910400391,
+                -0.03827982395887375,
+                -0.363187700510025
+            ],
+            "scale": [
+                0.12048374861478806,
+                0.12048374861478806,
+                0.12048374861478806
+            ],
+            "name": "House _n3d"
+        }
+    ],
+    "samplers": [
+        {}
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "name": "scene"
+        }
+    ],
+    "textures": [
+        {
+            "name": "tmp_image_pie_c555_ed94_52e8",
+            "sampler": 0,
+            "source": 0
+        },
+        {
+            "name": "base_color_image_texture",
+            "sampler": 0,
+            "source": 1
+        },
+        {
+            "name": "sampler_sampler",
+            "sampler": 0,
+            "source": 2
+        },
+        {
+            "name": "normal_image_texture",
+            "sampler": 0,
+            "source": 3
+        },
+        {
+            "name": "base_color_image_texture",
+            "sampler": 0,
+            "source": 4
+        },
+        {
+            "name": "roughness_image_texture",
+            "sampler": 0,
+            "source": 5
+        },
+        {
+            "name": "normal_image_texture",
+            "sampler": 0,
+            "source": 6
+        },
+        {
+            "name": "base_color_image_texture",
+            "sampler": 0,
+            "source": 7
+        },
+        {
+            "name": "sampler_sampler",
+            "sampler": 0,
+            "source": 8
+        },
+        {
+            "name": "normal_image_texture",
+            "sampler": 0,
+            "source": 9
+        }
+    ],
+    "scene": 0,
+    "extensionsUsed": [
+        "KHR_texture_transform",
+        "KHR_materials_specular",
+        "KHR_materials_transmission",
+        "KHR_materials_volume"
+    ],
+    "extensionsRequired": [
+        "KHR_texture_transform"
+    ]
+}
